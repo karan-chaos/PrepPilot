@@ -87,4 +87,11 @@ export const API_PATHS = {
         MINE: "/api/interview-experiences/mine",
         UPDATE_STATUS: (id) => `/api/interview-experiences/${id}/status`,
     },
+    CHECKINS: {
+        CHECKIN: "/api/checkins",
+        TODAY: "/api/checkins/today",
+        RECENT: "/api/checkins/recent",
+        TREND: "/api/checkins/trend",
+        INSIGHTS: "/api/checkins/insights",
+    },
 };

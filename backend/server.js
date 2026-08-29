@@ -160,6 +160,8 @@ const roadmapRoutes = require("./routes/roadmapRoutes");
 app.use("/api/roadmaps", roadmapRoutes);
 const interviewExperienceRoutes = require("./routes/interviewExperienceRoutes");
 app.use("/api/interview-experiences", generalLimiter, interviewExperienceRoutes);
+const checkinRoutes = require("./routes/checkinRoutes");
+app.use("/api/checkins", generalLimiter, checkinRoutes);
 
 
 app.use(
